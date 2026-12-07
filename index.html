@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="कृषि मित्र - किसानों का अपना डिजिटल साथी। मौसम, फसल के भाव और खेती की जानकारी एक ही जगह।" />
+    <title>कृषि मित्र | Krishi Mitra</title>
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand" aria-label="Krishi Mitra home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M12 20c0-6 0-9-4-13 5 1 8 4 8 9"/><path d="M12 20c0-4 1-7 5-10-1 5-2 7-5 10"/></svg>
+          </span>
+          <span class="brand-text">
+            <strong data-i18n="brand">कृषि मित्र</strong>
+            <small data-i18n="tagline_short">किसानों का डिजिटल साथी</small>
+          </span>
+        </a>
+
+        <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+          <a href="#home" data-i18n="nav_home">मुखपृष्ठ</a>
+          <a href="#weather" data-i18n="nav_weather">मौसम</a>
+          <a href="#prices" data-i18n="nav_prices">फसल के भाव</a>
+          <a href="#fuel" data-i18n="nav_fuel">ईंधन</a>
+          <a href="#trend" data-i18n="nav_trend">पुराने भाव</a>
+          <a href="#services" data-i18n="nav_seeds">बीज और खाद</a>
+          <a href="#assistant" data-i18n="nav_assistant">सहायक</a>
+        </nav>
+
+        <div class="header-actions">
+          <button id="langToggle" class="lang-toggle" type="button" aria-label="Switch language">
+            <span id="langLabel">EN</span>
+          </button>
+          <button id="menuToggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Open menu">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section id="home" class="hero">
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <p class="hero-greeting" data-i18n="hero_greeting">नमस्ते किसान भाई!</p>
+          <h1 class="hero-title" data-i18n="hero_title">खेती की हर जानकारी, अब आपके साथ।</h1>
+          <p class="hero-sub" data-i18n="hero_sub">मौसम, फसल के भाव और खेती से जुड़ी जरूरी जानकारी एक ही जगह।</p>
+
+          <div class="hero-picker">
+            <label for="districtSelect" data-i18n="district_label">अपना जिला चुनें</label>
+            <div class="select-wrap">
+              <select id="districtSelect">
+                <option value="">--</option>
+              </select>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </div>
+            <p id="districtNote" class="district-note" hidden></p>
+          </div>
+
+          <a href="#services" class="btn btn-gold" data-i18n="hero_cta">सेवाएँ देखें</a>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section id="services" class="section">
+        <div class="container">
+          <h2 class="section-title" data-i18n="services_title">हमारी सेवाएँ</h2>
+          <p class="section-sub" data-i18n="services_sub">नीचे दी गई सेवा पर टैप करें और जानकारी पाएँ।</p>
+
+          <div class="service-grid">
+            <a href="#weather" class="service-card" data-service="weather">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+              </span>
+              <h3 data-i18n="svc_weather_title">मौसम की जानकारी</h3>
+              <p data-i18n="svc_weather_desc">बारिश, धूप और तापमान की जानकारी जिससे बुवाई और कटाई सही समय पर हो।</p>
+              <span class="service-action" data-i18n="svc_weather_action">मौसम देखें <span aria-hidden="true">→</span></span>
+            </a>
+
+            <a href="#prices" class="service-card" data-service="prices">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 6.5c0-1.9-2.2-3-5-3s-5 1.1-5 3 2 2.7 5 3.3 5 1.6 5 3.7-2.2 3.5-5 3.5-5-1.2-5-3"/></svg>
+              </span>
+              <h3 data-i18n="svc_prices_title">फसल के भाव</h3>
+              <p data-i18n="svc_prices_desc">आज के मंडी भाव जानें और फसल बेचने का सही समय चुनें।</p>
+              <span class="service-action" data-i18n="svc_prices_action">भाव देखें <span aria-hidden="true">→</span></span>
+            </a>
+
+            <a href="#trend" class="service-card" data-service="trend">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-6"/></svg>
+              </span>
+              <h3 data-i18n="svc_trend_title">पुराने भाव</h3>
+              <p data-i18n="svc_trend_desc">पिछले महीनों के भाव देखें और फसल की कीमत का रुझान समझें।</p>
+              <span class="service-action" data-i18n="svc_trend_action">रुझान देखें <span aria-hidden="true">→</span></span>
+            </a>
+
+            <a href="#seeds" class="service-card" data-service="seeds">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V10"/><path d="M12 10C12 6 9 3 4 3c0 5 3 8 8 7z"/><path d="M12 14c0-3 2.5-5 7-5-.5 4-3 6-7 5z"/></svg>
+              </span>
+              <h3 data-i18n="svc_seeds_title">बीज और खाद</h3>
+              <p data-i18n="svc_seeds_desc">अच्छे बीज और सही खाद की जानकारी, फसल के हिसाब से।</p>
+              <span class="service-action" data-i18n="svc_seeds_action">जानकारी पाएँ <span aria-hidden="true">→</span></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- INFO SECTIONS -->
+      <section id="prices" class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title" data-i18n="prices_title">फसल के भाव</h2>
+            <p class="demo-badge" id="pricesDemoBadge" data-i18n="demo_badge">डेमो डेटा — केवल उदाहरण के लिए</p>
+          </div>
+          <p class="section-sub" id="pricesSubtitle" data-i18n="prices_sub">मंडी में बिकने वाली मुख्य फसलों के भाव।</p>
+
+          <!-- Crop market prices picker -->
+          <div class="market-picker" id="marketPicker">
+            <div class="picker-controls">
+              <div class="picker-field">
+                <label for="marketDistrict" data-i18n="cm_district_label">जिला</label>
+                <div class="select-wrap">
+                  <select id="marketDistrict">
+                    <option value="" data-i18n="cm_select_district">जिला चुनें</option>
+                  </select>
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </div>
+              </div>
+              <div class="picker-field">
+                <label for="marketCrop" data-i18n="cm_crop_label">फसल</label>
+                <div class="select-wrap">
+                  <select id="marketCrop">
+                    <option value="" data-i18n="cm_select_crop">फसल चुनें</option>
+                  </select>
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="market-result">
+              <p class="market-empty" id="marketEmpty" data-i18n="cm_pick_district">भाव देखने के लिए पहले जिला चुनें।</p>
+              <div class="market-details" id="marketDetails" hidden>
+                <div class="price-main">
+                  <span class="price-label" data-i18n="cm_price_label">आज का भाव</span>
+                  <span class="price-value" id="marketPrice">--</span>
+                  <span class="price-unit" data-i18n="cm_price_unit">₹ प्रति क्विंटल</span>
+                  <span class="market-change" id="marketChange"></span>
+                </div>
+                <div class="price-meta">
+                  <p><span data-i18n="cm_market_label">मंडी</span><strong id="marketName">--</strong></p>
+                  <p><span data-i18n="cm_updated_label">अंतिम अपडेट</span><strong id="marketUpdated">--</strong></p>
+                </div>
+                <div class="market-history">
+                  <p class="history-title" data-i18n="cm_history_title">पिछले 6 महीनों का भाव</p>
+                  <div class="trend-chart trend-chart-sm" id="marketHistoryChart" role="img" aria-label="Crop price trend, demonstration data"></div>
+                  <div class="trend-months trend-months-sm" id="marketHistoryMonths"></div>
+                </div>
+              </div>
+            </div>
+            <p class="source-note" data-i18n="cm_demo_note">यह उदाहरण (डेमो) डेटा है — असली मंडी भाव नहीं।</p>
+          </div>
+
+          <div class="table-wrap">
+            <table class="price-table" id="priceTable">
+              <thead>
+                <tr>
+                  <th data-i18n="th_crop">फसल</th>
+                  <th data-i18n="th_market">बाज़ार</th>
+                  <th data-i18n="th_price">भाव (₹/क्विंटल)</th>
+                  <th data-i18n="th_change">बदलाव</th>
+                </tr>
+              </thead>
+              <tbody id="priceTableBody"></tbody>
+            </table>
+          </div>
+          <p class="source-note" id="pricesSource" data-i18n="demo_source_note">स्रोत: उदाहरण हेतु दिखाया जा रहा है। असली भाव उपलब्ध होने पर स्रोत और अपडेट का समय यहाँ दिखेगा।</p>
+        </div>
+      </section>
+
+      <section id="weather" class="section">
+        <div class="container info-grid">
+          <div class="info-card" id="weatherCard">
+            <div class="section-head">
+              <h2 class="section-title" data-i18n="wf_title">मौसम का पूर्वानुमान</h2>
+              <p class="demo-badge" data-i18n="demo_badge">डेमो डेटा — केवल उदाहरण के लिए</p>
+            </div>
+            <p class="section-sub" data-i18n="wf_sub">अपना जिला चुनें — आज का तापमान, बारिश की संभावना और आने वाले 7 दिन का हाल।</p>
+
+            <div class="picker-field weather-picker">
+              <label for="weatherDistrictSelect" data-i18n="wf_district_label">जिला</label>
+              <div class="select-wrap">
+                <select id="weatherDistrictSelect">
+                  <option value="" data-i18n="cm_select_district">जिला चुनें</option>
+                </select>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </div>
+            </div>
+
+            <p class="market-empty" id="weatherEmpty" data-i18n="wf_pick">मौसम देखने के लिए पहले जिला चुनें।</p>
+
+            <div id="weatherDetails" hidden>
+              <p class="info-selected" id="weatherSelectedDistrict"></p>
+              <div class="weather-now">
+                <div class="weather-temp">
+                  <span class="temp-max" id="weatherTempMax">--</span>
+                  <span class="temp-min" id="weatherTempMin">--</span>
+                </div>
+                <div class="weather-condition">
+                  <p id="weatherCondition" class="condition-name">--</p>
+                  <p id="weatherRainChance" class="rain-chance">--</p>
+                  <p id="weatherRainMm" class="rain-mm muted">--</p>
+                </div>
+              </div>
+              <div class="weather-meta">
+                <p><span data-i18n="wf_humidity">नमी</span><strong id="weatherHumidity">--</strong></p>
+                <p><span data-i18n="wf_wind">हवा</span><strong id="weatherWind">--</strong></p>
+                <p><span data-i18n="wf_updated_label">अंतिम अपडेट</span><strong id="weatherUpdated">--</strong></p>
+              </div>
+              <p class="weather-advisory" id="weatherAdvisory"></p>
+            </div>
+          </div>
+
+          <div class="info-card" id="trend">
+            <h2 class="section-title" data-i18n="trend_title">पुराने भाव का रुझान</h2>
+            <p class="demo-badge" data-i18n="demo_badge">डेमो डेटा — केवल उदाहरण के लिए</p>
+            <p class="section-sub" data-i18n="trend_sub">पिछले 6 महीनों में गेहूं के भाव का उदाहरण।</p>
+            <div class="trend-chart" id="trendChart" role="img" aria-label="Wheat price trend, demonstration data"></div>
+            <div class="trend-months" id="trendMonths"></div>
+          </div>
+        </div>
+
+        <div class="container" style="margin-top: 20px;">
+          <div class="week-card" id="weekCard" hidden>
+            <h3 class="week-title" data-i18n="wf_week_title">आने वाले 7 दिन</h3>
+            <div class="week-scroll">
+              <div class="week-grid" id="weekGrid"></div>
+            </div>
+            <p class="source-note" data-i18n="wf_demo_note">यह उदाहरण (डेमो) डेटा है — असली मौसम पूर्वानुमान नहीं। ताज़ा जानकारी के लिए मौसम विभाग देखें।</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FUEL PRICES -->
+      <section id="fuel" class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title" data-i18n="fuel_title">ईंधन के दाम</h2>
+            <p class="demo-badge" data-i18n="demo_badge">डेमो डेटा — केवल उदाहरण के लिए</p>
+          </div>
+          <p class="section-sub" data-i18n="fuel_sub">डीज़ल और पेट्रोल के दाम जिले के हिसाब से। ट्रैक्टर और पंप सेट के खर्चे का अंदाज़ा लगाने में मदद करता है।</p>
+
+          <div class="fuel-picker">
+            <div class="picker-field">
+              <label for="fuelDistrict" data-i18n="fuel_district_label">जिला</label>
+              <div class="select-wrap">
+                <select id="fuelDistrict">
+                  <option value="" data-i18n="cm_select_district">जिला चुनें</option>
+                </select>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </div>
+            </div>
+            <p class="market-empty" id="fuelEmpty" data-i18n="fuel_pick">दाम देखने के लिए पहले जिला चुनें।</p>
+            <div class="fuel-grid" id="fuelGrid" hidden></div>
+            <p class="source-note" data-i18n="fuel_demo_note">यह उदाहरण (डेमो) डेटा है — असली पंप भाव नहीं।</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- AI ASSISTANT -->
+      <section id="assistant" class="section">
+        <div class="container assistant-wrap">
+          <div class="section-head">
+            <h2 class="section-title" data-i18n="ai_title">कृषि मित्र सहायक</h2>
+          </div>
+          <p class="section-sub" data-i18n="ai_sub">खेती से जुड़े अपने सवाल हिंदी में पूछें — बुवाई का समय, फसल चुनना, बीज, खाद या भाव।</p>
+
+          <div class="chat-card" id="chatCard">
+            <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+            <form class="chat-form" id="chatForm">
+              <label class="visually-hidden" for="chatInput" data-i18n="ai_input_label">अपना सवाल लिखें</label>
+              <input id="chatInput" type="text" autocomplete="off" data-i18n-placeholder="ai_input_placeholder" placeholder="जैसे: अभी कौन सी फसल बोनी चाहिए?" />
+              <button type="submit" class="btn btn-gold chat-send" data-i18n="ai_send">भेजें</button>
+            </form>
+            <div class="chat-foot">
+              <button type="button" class="chat-reset" id="chatReset" data-i18n="ai_reset">नई बातचीत</button>
+              <p class="source-note" data-i18n="ai_note">यह सहायक उदाहरण (डेमो) जानकारी देता है। बड़े फैसले से पहले अपने किसान सेवा केंद्र से ज़रूर मिलें।</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEEDS NOTICE -->
+      <section id="seeds" class="section section-alt">
+        <div class="container seeds-banner">
+          <div>
+            <h2 class="section-title" data-i18n="seeds_title">बीज और खाद</h2>
+            <p class="section-sub" data-i18n="seeds_sub">बीज और खाद से जुड़ी पूरी जानकारी यहाँ जल्द आ रही है — बुवाई के सही समय, मात्रा और दुकानदार से पूछने लायक सवाल।</p>
+          </div>
+          <span class="soon-chip" data-i18n="coming_soon">जल्द आ रहा है</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="footer-brand"><strong data-i18n="brand">कृषि मित्र</strong></p>
+          <p class="footer-desc" data-i18n="footer_desc">कृषि मित्र किसान भाइयों का डिजिटल साथी है — मौसम, फसल के भाव और खेती की जरूरी जानकारी सरल हिंदी में, एक ही जगह।</p>
+        </div>
+        <div>
+          <p class="footer-head" data-i18n="footer_links">जरूरी लिंक</p>
+          <a href="#home" data-i18n="nav_home">मुखपृष्ठ</a>
+          <a href="#weather" data-i18n="nav_weather">मौसम</a>
+          <a href="#prices" data-i18n="nav_prices">फसल के भाव</a>
+          <a href="#fuel" data-i18n="nav_fuel">ईंधन</a>
+          <a href="#assistant" data-i18n="nav_assistant">सहायक</a>
+          <a href="#trend" data-i18n="nav_trend">पुराने भाव</a>
+        </div>
+        <div>
+          <p class="footer-head" data-i18n="footer_contact">संपर्क</p>
+          <p class="footer-desc" data-i18n="footer_contact_desc">सुझाव या शिकायत के लिए अपने नज़दीकी किसान सेवा केंद्र से मिलें।</p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p data-i18n="footer_copy">© 2026 कृषि मित्र। किसानों के लिए, किसानों द्वारा।</p>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
