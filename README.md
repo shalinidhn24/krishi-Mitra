@@ -31,7 +31,7 @@ To make agricultural information more accessible to farmers and support better f
 
 🌐 Live Demo
 
-"Visit Krishi Mitra" (https://krishi-mitra-homepag-9tyh.bolt.host)
+[Visit Krishi Mitra](https://krishi-mitra-homepag-9tyh.bolt.host)
 
 ⚠️ Disclaimer
 
